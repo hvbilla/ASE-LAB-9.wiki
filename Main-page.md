@@ -15,11 +15,11 @@ If the user try to get his information using the get info button.
 
 Then it would display the user name which is stored during the user logging in. the implementation of complete scenario is done using the pug code.
 
-https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/details.JPG
+![](https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/details.JPG)
 
 Here we could see the implementation of the code using pug.
   
-https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/Dis-details.JPG
+![](https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/Dis-details.JPG)
 
 
-https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/index.JPG
+![](https://github.com/hvbilla/ASE-LAB-9/blob/master/Documentation/index.JPG)
